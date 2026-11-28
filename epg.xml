@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261128134552 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261128172358 ">
   <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
     <display-name>Aaj Tak</display-name>
     <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
-    <title>Aaj Tak LIVE TV: Rahul Gandhi| Delimitation Bill | Parliament Session | INDIA Aliiance | PM Modi 2026-11-28 13:44</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV: Rahul Gandhi| Delimitation Bill | Parliament Session | INDIA Aliiance | PM Modi 2026-11-28 17:23</title>
     <desc>Live YouTube stream from Aaj Tak</desc>
     <category>Live</category>
   </programme>
@@ -13,8 +13,8 @@
     <display-name>ABP NEWS</display-name>
     <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
-    <title>ABP NEWS LIVE: Delimitation Bill | Parliament | Modi Cabinet Meeting | UP Election | Rahul Gandhi 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS LIVE: Delimitation Bill | Parliament | Modi Cabinet Meeting | UP Election | Rahul Gandhi 2026-11-28 17:23</title>
     <desc>Live YouTube stream from ABP NEWS</desc>
     <category>Live</category>
   </programme>
@@ -22,8 +22,8 @@
     <display-name>BIGTV24X7</display-name>
     <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
-    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Mission Chakkakomban 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Mission Chakkakomban 2026-11-28 17:23</title>
     <desc>Live YouTube stream from BIGTV24X7</desc>
     <category>Live</category>
   </programme>
@@ -31,8 +31,8 @@
     <display-name>Rajasthan Patrika</display-name>
     <icon src="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
-    <title>Patrika TV LIVE | Rajasthan Patrika | Super Fast News LIVE | Top News LIVE | Aaj Ki Taaza Khabar 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
+    <title>Patrika TV LIVE | Rajasthan Patrika | Super Fast News LIVE | Top News LIVE | Aaj Ki Taaza Khabar 2026-11-28 17:23</title>
     <desc>Live YouTube stream from Rajasthan Patrika</desc>
     <category>Live</category>
   </programme>
@@ -40,8 +40,8 @@
     <display-name>ABC News</display-name>
     <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
-    <title>LIVE: ABC News Live - Saturday, November 28 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - Saturday, November 28 2026-11-28 17:23</title>
     <desc>Live YouTube stream from ABC News</desc>
     <category>Live</category>
   </programme>
@@ -49,8 +49,8 @@
     <display-name>Hindustan Times</display-name>
     <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
-    <title>WATCH LIVE: Taiwan Goes to Polls in Key Local Elections | Lai Ching-te Votes 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>WATCH LIVE: French Protesters March for Women's Rights and Better Living Costs 2026-11-28 17:23</title>
     <desc>Live YouTube stream from Hindustan Times</desc>
     <category>Live</category>
   </programme>
@@ -58,8 +58,8 @@
     <display-name>LiveNOW from FOX</display-name>
     <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
-    <title>LIVE: Storms nationwide impact holiday travel, US-Iran conflict latest &amp; more top stories 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>LIVE: NYC Thanksgiving parade, storms nationwide impact travel, US-Iran conflict, more top stories 2026-11-28 17:23</title>
     <desc>Live YouTube stream from LiveNOW from FOX</desc>
     <category>Live</category>
   </programme>
@@ -67,9 +67,18 @@
     <display-name>NewsX World</display-name>
     <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
   </channel>
-  <programme start="20261128134552 +0000" stop="20261128144552 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
-    <title>Hamburg SV vs Bayern Munich LIVE | Bundesliga | Live Score &amp; Commentary | NewsX World 2026-11-28 13:45</title>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>Real Madrid vs Alavés LIVE | LaLiga | Live Score &amp; Commentary | NewsX World 2026-11-28 17:23</title>
     <desc>Live YouTube stream from NewsX World</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UC8k4-igSOZ5Q2NPvgwKIfCw">
+    <display-name>JOJO</display-name>
+    <icon src="logos/UC8k4-igSOZ5Q2NPvgwKIfCw.jpg"/>
+  </channel>
+  <programme start="20261128172358 +0000" stop="20261128182358 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
+    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-11-28 17:23</title>
+    <desc>Live YouTube stream from JOJO</desc>
     <category>Live</category>
   </programme>
 </tv>
