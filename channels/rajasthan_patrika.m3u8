@@ -2,11 +2,11 @@
 #EXT-X-VERSION:3
 # Channel: Rajasthan Patrika
 # ID: UCWk-7Yosyvzln9ZzJg8BvVg
-# Quality: 1080p
+# Quality: 720p
 # Country: UK
-# Status: LIVE (as of 04:21 UTC)
-# Generated: 2026-11-29 04:21:02 UTC
-# URL expires: ~09:21 UTC (refresh playlist if expired)
+# Status: LIVE (as of 04:53 UTC)
+# Generated: 2026-11-30 04:53:46 UTC
+# URL expires: ~09:53 UTC (refresh playlist if expired)
 
-#EXTINF:-1 tvg-id="UCWk-7Yosyvzln9ZzJg8BvVg" tvg-logo="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg" tvg-name="Rajasthan Patrika" group-title="Individual",Rajasthan Patrika [1080p] 🔴 LIVE
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1795947625/ei/CagLa7uyEeyKsfIP0J_e0AE/ip/2a09:bac5:cbbb:154b::21f:103/id/aVCY_Q0ds0w.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-nx57ynsr.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb9nPSooDwWguHDKlupfuub8-EGmDlptNMIGRg0dUr5yScngLNqyoChDno7ifBw6gNwNhEzlBTPn/spc/nfZ8ZjF1CQ2aaU6cw2LsdpSpvOaswtrjZt7Xzgkda6IDzViIlM9WekACryFY/vprv/1/reg/0/playlist_type/DVR/initcwndbps/4378625/met/1795926025,/mh/n_/mm/44/mn/sn-nx57ynsr/ms/lva/mv/m/mvi/1/pl/40/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1795925555/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAO7jzJjn6SfnflXJsQ-88S3r9WNPHKSybOZx4pieOq8XAiB_Uussp2ZOlR9MwuWU8L0GmGrz77DOJRAiRvG258BFKg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgalQU_58RqiEEmGHSr66plIXDZpHq8pgdeFgNqfSGuvcCIQDLXY7lS-V6xkEAVjSwWJhl-9hpV0iY7pm07rK0--5Q4A%3D%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="UCWk-7Yosyvzln9ZzJg8BvVg" tvg-logo="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg" tvg-name="Rajasthan Patrika" group-title="Individual",Rajasthan Patrika [720p] 🔴 LIVE
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796035986/ei/MgENa8W8IuKRsfIPkqKD6Qw/ip/2a09:bac1:76a0:8e0::4e8:ca/id/_2i0np1vQAs.2/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/rqh/1/hls_chunk_host/rr2---sn-ojvgq5-c9.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb8-TagZxgeaxJ4WOZNdoYAPqJJTmQLcwKiUlqD4s-yQ0h0BLzWDEiuwSoZEi470cD62VCGlbiMB/spc/nfZ8ZlnlnJMOtF1fW7JetFIA1E4MNck-KHARGAgU4Okg70WfOh1EZBA42zsq/vprv/1/reg/0/playlist_type/DVR/initcwndbps/4267250/met/1796014387,/mh/lP/mm/44/mn/sn-ojvgq5-c9/ms/lva/mv/m/mvi/2/pl/54/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338435/mt/1796013874/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhALiSK6_NejvOO0HOCMTLkPh1rlobcmskjEJjZAMZKi6wAiEAgUt_Pgg6Ao1naeixBqkS2FN4_79C1MQhE9IOarjwHG8%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAKOWnXUwxbmUeQ-f_a47B9EdwJmoCBx8UmA60f0Zl88iAiEAjEpFtg2-J-BegRhVeiIa6FWIy_ataY-CwQs-OLan8m0%3D/playlist/index.m3u8
