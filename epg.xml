@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261130045346 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261201134651 ">
   <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
     <display-name>Aaj Tak</display-name>
     <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
-    <title>Aaj Tak LIVE TV: Parliament Special Session | Delimitation Bill | PM Modi | Rahul Gandhi |Hindi News 2026-11-30 04:52</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV:Delimitation Bill Voting Live | Parliament Session | Congress | PM Modi | Hindi News 2026-12-01 13:45</title>
     <desc>Live YouTube stream from Aaj Tak</desc>
     <category>Live</category>
   </programme>
@@ -13,8 +13,8 @@
     <display-name>ABP NEWS</display-name>
     <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
-    <title>ABP NEWS LIVE: Delimitation Bill | Parliament | Lok Sabha | DMK | UP Election 20207 | Rahul Gandhi 2026-11-30 04:52</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS LIVE: Delimitation Bill Passed in Lok Sabha | Parliament | INDIA Bloc | Rahul Gandhi 2026-12-01 13:45</title>
     <desc>Live YouTube stream from ABP NEWS</desc>
     <category>Live</category>
   </programme>
@@ -22,8 +22,8 @@
     <display-name>BIGTV24X7</display-name>
     <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
-    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Mission Chakkakomban 2026-11-30 04:52</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Parliament | Delimitation Bill 2026-12-01 13:45</title>
     <desc>Live YouTube stream from BIGTV24X7</desc>
     <category>Live</category>
   </programme>
@@ -31,8 +31,8 @@
     <display-name>Rajasthan Patrika</display-name>
     <icon src="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
-    <title>Bhilwara में Deputy Pradhan Election पर बवाल! MLA-SP आमने-सामने। Rajasthan Politics 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
+    <title>Lok Sabha LIVE | Delimitation Bill Debate LIVE | Special Parliament Session | BJP Vs Opposition 2026-12-01 13:46</title>
     <desc>Live YouTube stream from Rajasthan Patrika</desc>
     <category>Live</category>
   </programme>
@@ -40,8 +40,8 @@
     <display-name>ABC News</display-name>
     <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
-    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - Tuesday, December 1 2026-12-01 13:46</title>
     <desc>Live YouTube stream from ABC News</desc>
     <category>Live</category>
   </programme>
@@ -49,8 +49,8 @@
     <display-name>Hindustan Times</display-name>
     <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
-    <title>LIVE: Schiff Says Trump Turned Presidency Into A 'Crooked Family Business' In Blunt Senate Speech 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>WATCH LIVE: Putin Addresses VTB Investment Forum in Moscow | Russia's Economic Outlook 2026-12-01 13:46</title>
     <desc>Live YouTube stream from Hindustan Times</desc>
     <category>Live</category>
   </programme>
@@ -58,8 +58,8 @@
     <display-name>LiveNOW from FOX</display-name>
     <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
-    <title>TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote &amp; more 2026-12-01 13:46</title>
     <desc>Live YouTube stream from LiveNOW from FOX</desc>
     <category>Live</category>
   </programme>
@@ -67,8 +67,8 @@
     <display-name>NewsX World</display-name>
     <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
-    <title>Alaska Massive Earthquake Live:Alaska Tsunami Alert: Powerful Earthquake Rocks Aleutian Islands| NXW 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>Serbia U17 VS China U17 LIVE | FIFA Under-17 World Cup | SCORECARD | WATCH LIVE 2026-12-01 13:46</title>
     <desc>Live YouTube stream from NewsX World</desc>
     <category>Live</category>
   </programme>
@@ -76,8 +76,8 @@
     <display-name>JOJO</display-name>
     <icon src="logos/UC8k4-igSOZ5Q2NPvgwKIfCw.jpg"/>
   </channel>
-  <programme start="20261130045346 +0000" stop="20261130055346 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
-    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-11-30 04:53</title>
+  <programme start="20261201134651 +0000" stop="20261201144651 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
+    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-12-01 13:46</title>
     <desc>Live YouTube stream from JOJO</desc>
     <category>Live</category>
   </programme>
