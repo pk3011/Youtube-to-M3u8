@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261205020902 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261206044017 ">
   <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
     <display-name>Aaj Tak</display-name>
     <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
-    <title>Aaj Tak LIVE TV: Women Reservation Bill | PM Modi | UPPSC |Rahul Gandhi | Delimitation Bill | BJP 2026-12-05 02:07</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV: PM Modi | RJD Crisis | UP Election 2027 | CM Yogi | Tejashwi | Hindi News 2026-12-06 04:39</title>
     <desc>Live YouTube stream from Aaj Tak</desc>
     <category>Live</category>
   </programme>
@@ -13,8 +13,8 @@
     <display-name>ABP NEWS</display-name>
     <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
-    <title>ABP NEWS TV LIVE: Amarinder Singh | UPPSC Protest | NCP | Delimitation | Rahul Gandhi 2026-12-05 02:07</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS TV LIVE: RJD Crisis | PM Modi | Misa Bharti | Rahul Gandhi | Weather | NCP News | Mathura 2026-12-06 04:39</title>
     <desc>Live YouTube stream from ABP NEWS</desc>
     <category>Live</category>
   </programme>
@@ -22,8 +22,8 @@
     <display-name>BIGTV24X7</display-name>
     <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
-    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Parliament | Delimitation Bill 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Parliament | Delimitation Bill 2026-12-06 04:39</title>
     <desc>Live YouTube stream from BIGTV24X7</desc>
     <category>Live</category>
   </programme>
@@ -31,8 +31,8 @@
     <display-name>Rajasthan Patrika</display-name>
     <icon src="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
-    <title>Patrika TV LIVE | Rajasthan Patrika | Super Fast News LIVE | Top News LIVE | Aaj Ki Taaza Khabar 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
+    <title>Delimitation Bill Voting पर Supriya Sule से नाराजगी, मुंडवाया सिर | NCP SP | Sharad Pawar 2026-12-06 04:39</title>
     <desc>Live YouTube stream from Rajasthan Patrika</desc>
     <category>Live</category>
   </programme>
@@ -40,8 +40,8 @@
     <display-name>ABC News</display-name>
     <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
-    <title>LIVE: ABC News Live - Friday, December 4 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-12-06 04:39</title>
     <desc>Live YouTube stream from ABC News</desc>
     <category>Live</category>
   </programme>
@@ -49,8 +49,8 @@
     <display-name>Hindustan Times</display-name>
     <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
-    <title>LIVE: 'SHE WAS 20 YEARS YOUNGER!' Jensen Huang Grilled Over Affair As Senator Raises Security Fears 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>LIVE: US Military's First Execution Since 1961 as Nidal Hasan Faces Firing Squad at Fort Hood, Texas 2026-12-06 04:39</title>
     <desc>Live YouTube stream from Hindustan Times</desc>
     <category>Live</category>
   </programme>
@@ -58,8 +58,8 @@
     <display-name>LiveNOW from FOX</display-name>
     <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
-    <title>LIVE BREAKING: Elko New Market police chief killed in Minneapolis, Texas mass shooting 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>LIVE NEWS: Fort Hood shooter execution, Sec. Hegseth remarks at the Reagan National Defense Forum 2026-12-06 04:40</title>
     <desc>Live YouTube stream from LiveNOW from FOX</desc>
     <category>Live</category>
   </programme>
@@ -67,8 +67,8 @@
     <display-name>NewsX World</display-name>
     <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
-    <title>Al Nassr vs Al Qadsiah LIVE | As Ronaldo's Side Chase Three Points | Cristiano Ronaldo's Al Nassr 2026-12-05 02:08</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>LONDON PROTEST LIVE :  London Protesters Rally Against Artificial Intelligence's Growing Influence 2026-12-06 04:40</title>
     <desc>Live YouTube stream from NewsX World</desc>
     <category>Live</category>
   </programme>
@@ -76,8 +76,8 @@
     <display-name>JOJO</display-name>
     <icon src="logos/UC8k4-igSOZ5Q2NPvgwKIfCw.jpg"/>
   </channel>
-  <programme start="20261205020902 +0000" stop="20261205030902 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
-    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-12-05 02:09</title>
+  <programme start="20261206044017 +0000" stop="20261206054017 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
+    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-12-06 04:40</title>
     <desc>Live YouTube stream from JOJO</desc>
     <category>Live</category>
   </programme>
