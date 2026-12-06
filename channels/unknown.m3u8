@@ -1,12 +1,12 @@
 #EXTM3U
 #EXT-X-VERSION:3
 # Channel: Unknown
-# ID: UCvu9pKtF3Y8KaJVD-WMiOrg
+# ID: UC8k4-igSOZ5Q2NPvgwKIfCw
 # Quality: 1080p
 # Country: UK
-# Status: LIVE (as of 22:06 UTC)
-# Generated: 2026-08-29 22:06:39 UTC
-# URL expires: ~03:06 UTC (refresh playlist if expired)
+# Status: LIVE (as of 22:10 UTC)
+# Generated: 2026-12-06 22:10:33 UTC
+# URL expires: ~03:10 UTC (refresh playlist if expired)
 
-#EXTINF:-1 tvg-id="UCvu9pKtF3Y8KaJVD-WMiOrg" tvg-logo="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg" tvg-name="Unknown" group-title="Individual",Unknown [1080p] 🔴 LIVE
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1788062799/ei/71eTasflDKWDkucP4OfrqAU/ip/2a09:bac5:c82d:a0::10:51d/id/rJYbcZ0rJF0.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr7---sn-mp.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AR3QkAknjwnLdFDMlzMsc6euuLfwLndcvT74g71w_u7RDdeXw7tOgckbylOo0UiyYlYr8-uQuCPsA6zo/spc/KBGBcqORA1RmEutTPJIsJ8FQMyMy_3rVS52b0dSufsFPDsbKcruDYG0UBCAuWrCH/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2636250/met/1788041199,/mh/yl/mm/44/mn/sn-mp/ms/lva/mv/m/mvi/7/pl/39/rms/lva,lva/dover/11/pacing/0/keepalive/yes/fexp/51565116,52135441/mt/1788040826/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgOLFI52Lgba0O-hDQNiz6mfcyH1OPF1QbSzR8PW3Drz4CIQCrNVcfxUdYQlmnn896GIkt26wTZ6jfC6WDU7nM-QdfEQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgLyazVkku5HMcqhzWBQ87nq2M7FvzGKADZk3YtW7sM-UCIQCo1fSm300nKW2I7l5vESwE2ftitXx80n61k3aQty7RGw%3D%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="UC8k4-igSOZ5Q2NPvgwKIfCw" tvg-logo="logos/UC8k4-igSOZ5Q2NPvgwKIfCw.jpg" tvg-name="Unknown" group-title="Individual",Unknown [1080p] 🔴 LIVE
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796616633/ei/Wd0Va6T2EqGAkucPxozysAI/ip/2a09:bac1:76a1:5e78::401:1e/id/bnO1FvSxRQs.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr8---sn-aj5ua5-54.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZFAFb_7-zgXFZI9UkzSlxPBGY5236m_x6kn0hch-RRdFTPKYyrVfAibCO3F8pIvGZIBFMZKw9GzZFJd/spc/nfZ8ZoLwTK5Wk0YdAGgKVPwJ0CA9KTAe-QrvjOAcUNnZ_VQWN2fmZnGl4YEG/vprv/1/reg/0/playlist_type/DVR/initcwndbps/10238875/met/1796595033,/mh/u1/mm/44/mn/sn-aj5ua5-54/ms/lva/mv/m/mvi/8/pl/48/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338435,52390982,52409618/mt/1796594683/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAN11u8caYIXgRDwmWwHy7PMGChGhQLZt_oXklGk7sHiXAiEA0NuHlorf9vvSOVk29wJ9VNHGDNBhrSt4E4oaPSWVLV8%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgHmJvtCEszHaNlY4HrRnD2rK7PnXI8pT6fSaDzViezc0CIAMMoTFXCGW3tylgttF8HpEUw3AA5nioQEmzKuf4Lvjc/playlist/index.m3u8
