@@ -4,27 +4,27 @@
   "offline": 0,
   "error": 0,
   "qualities": {
-    "1080p": 6,
-    "720p": 3,
+    "1080p": 5,
+    "720p": 4,
     "480p": 0,
     "other": 0
   },
   "by_category": {
-    "General": 7,
-    "News": 2
+    "General": 6,
+    "News": 3
   },
   "by_country": {
     "UK": 9
   },
   "individual_channels": [
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "Aaj Tak",
+      "file": "channels/aaj_tak.m3u8",
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "ABP NEWS",
+      "file": "channels/abp_news.m3u8",
       "quality": "1080p"
     },
     {
@@ -55,11 +55,11 @@
     {
       "name": "NewsX World",
       "file": "channels/newsx_world.m3u8",
-      "quality": "1080p"
+      "quality": "720p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "JOJO",
+      "file": "channels/jojo.m3u8",
       "quality": "1080p"
     }
   ]
