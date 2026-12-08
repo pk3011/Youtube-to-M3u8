@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261207045806 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261208063537 ">
   <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
     <display-name>Aaj Tak</display-name>
     <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
-    <title>Aaj Tak LIVE TV: PM Modi | Delimitation | RJD Crisis | Rahul Gandhi | UP Election 2027 | Hindi News 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV: Akhilesh Yadav Visit Ram Mandir | UP Election | Delimitation | PM Modi | Hindi News 2026-12-08 06:34</title>
     <desc>Live YouTube stream from Aaj Tak</desc>
     <category>Live</category>
   </programme>
@@ -13,8 +13,8 @@
     <display-name>ABP NEWS</display-name>
     <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
-    <title>ABP NEWS TV LIVE: RJD Crisis | PM Modi | Misa Bharti | Rahul Gandhi | Weather | NCP News | Mathura 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS TV LIVE: Akhilesh Ayodhya Visit | RJD | Delimitation | Rahul Gandhi | UP Election 2027 |SIR 2026-12-08 06:34</title>
     <desc>Live YouTube stream from ABP NEWS</desc>
     <category>Live</category>
   </programme>
@@ -22,26 +22,17 @@
     <display-name>BIGTV24X7</display-name>
     <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
-    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Breaking News Kerala 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Breaking News Kerala 2026-12-08 06:34</title>
     <desc>Live YouTube stream from BIGTV24X7</desc>
-    <category>Live</category>
-  </programme>
-  <channel id="UCWk-7Yosyvzln9ZzJg8BvVg">
-    <display-name>Rajasthan Patrika</display-name>
-    <icon src="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg"/>
-  </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
-    <title>Delimitation Bill: आया Rohit Pawar पर Congress का बड़ा बयान | Supriya Sule | NCP SP | Sharad Pawar 2026-12-07 04:57</title>
-    <desc>Live YouTube stream from Rajasthan Patrika</desc>
     <category>Live</category>
   </programme>
   <channel id="UCBi2mrWuNuyYy4gbM6fU18Q">
     <display-name>ABC News</display-name>
     <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
-    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-12-08 06:35</title>
     <desc>Live YouTube stream from ABC News</desc>
     <category>Live</category>
   </programme>
@@ -49,8 +40,8 @@
     <display-name>Hindustan Times</display-name>
     <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
-    <title>LIVE: Trump Pushes for Massive Military Expansion, Sets Sights on $1.5 Trillion Defence Budget | US 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>LIVE: UN Water Conference Opens in Abu Dhabi to Address Global Water and Sanitation Challenges 2026-12-08 06:35</title>
     <desc>Live YouTube stream from Hindustan Times</desc>
     <category>Live</category>
   </programme>
@@ -58,8 +49,8 @@
     <display-name>LiveNOW from FOX</display-name>
     <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
-    <title>TOP STORIES: Chuck Schumer to retire, Ft. Hood shooter executed, Luigi Mangione apologizes 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>LIVE: Pearl Harbor anniversary, VP Vance fraud remarks, Schumer retirement, more top stories 2026-12-08 06:35</title>
     <desc>Live YouTube stream from LiveNOW from FOX</desc>
     <category>Live</category>
   </programme>
@@ -67,8 +58,8 @@
     <display-name>NewsX World</display-name>
     <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
-    <title>Saudi Arabia Under Attack: Houthis Drone Strike Hits Skyscraper In Riyadh 2026-12-07 04:57</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>Pakistan Airstrikes Afghanistan LIVE : Pakistan Afghanistan Tensions Rise After Airstrikes Kill 3 2026-12-08 06:35</title>
     <desc>Live YouTube stream from NewsX World</desc>
     <category>Live</category>
   </programme>
@@ -76,8 +67,8 @@
     <display-name>JOJO</display-name>
     <icon src="logos/UC8k4-igSOZ5Q2NPvgwKIfCw.jpg"/>
   </channel>
-  <programme start="20261207045806 +0000" stop="20261207055806 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
-    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-12-07 04:58</title>
+  <programme start="20261208063537 +0000" stop="20261208073537 +0000" channel="UC8k4-igSOZ5Q2NPvgwKIfCw">
+    <title>🔴 LIVE: JOJO TV — Gujarati Movies, Shows, Web Series &amp; Natak Non-Stop 2026-12-08 06:35</title>
     <desc>Live YouTube stream from JOJO</desc>
     <category>Live</category>
   </programme>
