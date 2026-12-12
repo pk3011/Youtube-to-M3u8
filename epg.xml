@@ -1,2 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261211123713 "/>
+<tv generator-info-name="YouTube Live EPG Generator" date="20261212071857 ">
+  <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
+    <display-name>Aaj Tak</display-name>
+    <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV: PM Modi LIVE Canada | Rahul Gandhi | UP Election 2027 | CM Yogi | Hindi News 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from Aaj Tak</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCRWFSbif-RFENbBrSiez1DA">
+    <display-name>ABP NEWS</display-name>
+    <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS TV LIVE: Delimitation | Ujjain Hanuman | RJD| PM Modi Canada | Rahul Gandhi | UP Elections 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from ABP NEWS</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <display-name>BIGTV24X7</display-name>
+    <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>BigTV Live | Malayalam News Live | BIG TV MALAYALAM | Latest News| Breaking News Kerala 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from BIGTV24X7</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCWk-7Yosyvzln9ZzJg8BvVg">
+    <display-name>Rajasthan Patrika</display-name>
+    <icon src="logos/UCWk-7Yosyvzln9ZzJg8BvVg.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCWk-7Yosyvzln9ZzJg8BvVg">
+    <title>Akhilesh Yadav Ayodhya Visit: दर्शन के बाद शुद्धिकरण की कोशिश, भड़के अखिलेश | PDA | UP Election 2027 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from Rajasthan Patrika</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <display-name>ABC News</display-name>
+    <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from ABC News</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCm7lHFkt2yB_WzL67aruVBQ">
+    <display-name>Hindustan Times</display-name>
+    <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>LIVE: Explosion Reported at Industrial Complex in Baric Near Serbia's Capital Belgrade 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from Hindustan Times</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <display-name>LiveNOW from FOX</display-name>
+    <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>LIVE NEWS: Shooting at Islamic Dawa Center in Milwaukee, Senate passes bill to keep government open 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from LiveNOW from FOX</desc>
+    <category>Live</category>
+  </programme>
+  <channel id="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <display-name>NewsX World</display-name>
+    <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
+  </channel>
+  <programme start="20261212071857 +0000" stop="20261212081857 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>Maldives Cyclone LIVE : Cyclone Kaani:Maldives Braces For Severe Weather Amid Sri Lanka Flood Crisis 2026-12-12 07:18</title>
+    <desc>Live YouTube stream from NewsX World</desc>
+    <category>Live</category>
+  </programme>
+</tv>
