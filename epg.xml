@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261227191718 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261227232306 ">
   <channel id="UCt4t-jeY85JegMlZ-E5UWtA">
     <display-name>Aaj Tak</display-name>
     <icon src="logos/UCt4t-jeY85JegMlZ-E5UWtA.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
-    <title>Aaj Tak LIVE TV: Sheikh Hasina | Bangladesh | UP Election 2027 | MLC | PM Modi | CM Yogi | BJP 2026-12-27 19:16</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCt4t-jeY85JegMlZ-E5UWtA">
+    <title>Aaj Tak LIVE TV: Sheikh Hasina | Bangladesh | UP Election 2027 | MLC | PM Modi | CM Yogi | BJP 2026-12-27 23:22</title>
     <desc>Live YouTube stream from Aaj Tak</desc>
     <category>Live</category>
   </programme>
@@ -13,8 +13,8 @@
     <display-name>ABP NEWS</display-name>
     <icon src="logos/UCRWFSbif-RFENbBrSiez1DA.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
-    <title>ABP NEWS TV LIVE: Sheikh Hasina | PM Modi | UP Election 2027 | Chandigarh | Weather | Seat Sharing 2026-12-27 19:16</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCRWFSbif-RFENbBrSiez1DA">
+    <title>ABP NEWS TV LIVE: Sheikh Hasina | PM Modi | UP Election 2027 | Chandigarh | Weather | Seat Sharing 2026-12-27 23:22</title>
     <desc>Live YouTube stream from ABP NEWS</desc>
     <category>Live</category>
   </programme>
@@ -22,8 +22,8 @@
     <display-name>BIGTV24X7</display-name>
     <icon src="logos/UClFe5TPbW1MVrOPpbNHTDoQ.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
-    <title>Big T V Live  | Live News Updates | Malayalam News Live | 2026-12-27 19:16</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UClFe5TPbW1MVrOPpbNHTDoQ">
+    <title>Big TV Live  | Live News Updates | Malayalam News Live | K Jayakumar 2026-12-27 23:22</title>
     <desc>Live YouTube stream from BIGTV24X7</desc>
     <category>Live</category>
   </programme>
@@ -31,8 +31,8 @@
     <display-name>ABC News</display-name>
     <icon src="logos/UCBi2mrWuNuyYy4gbM6fU18Q.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
-    <title>LIVE: ABC News Live - Sunday, December 27 2026-12-27 19:16</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCBi2mrWuNuyYy4gbM6fU18Q">
+    <title>LIVE: ABC News Live - 24/7 news, context and analysis 2026-12-27 23:22</title>
     <desc>Live YouTube stream from ABC News</desc>
     <category>Live</category>
   </programme>
@@ -40,8 +40,8 @@
     <display-name>Hindustan Times</display-name>
     <icon src="logos/UCm7lHFkt2yB_WzL67aruVBQ.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
-    <title>LIVE | Mesmerizing View As New Year's Eve Crystal Ball Installed At NY Times Square Ahead Of 2027 2026-12-27 19:16</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCm7lHFkt2yB_WzL67aruVBQ">
+    <title>LIVE | Mesmerizing View As New Year's Eve Crystal Ball Installed At NY Times Square Ahead Of 2027 2026-12-27 23:22</title>
     <desc>Live YouTube stream from Hindustan Times</desc>
     <category>Live</category>
   </programme>
@@ -49,8 +49,8 @@
     <display-name>LiveNOW from FOX</display-name>
     <icon src="logos/UCJg9wBPyKMNA5sRDnvzmkdg.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
-    <title>TOP STORIES: NASA spacewalk continues, Israel protest turns violent 2026-12-27 19:17</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCJg9wBPyKMNA5sRDnvzmkdg">
+    <title>TOP STORIES: NASA spacewalk continues, Israel protest turns violent 2026-12-27 23:22</title>
     <desc>Live YouTube stream from LiveNOW from FOX</desc>
     <category>Live</category>
   </programme>
@@ -58,8 +58,8 @@
     <display-name>NewsX World</display-name>
     <icon src="logos/UCvu9pKtF3Y8KaJVD-WMiOrg.jpg"/>
   </channel>
-  <programme start="20261227191718 +0000" stop="20261227201718 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
-    <title>Cremonese vs Ascoli LIVE: Italian Football Clash, Match Updates and Latest Action 2026-12-27 19:17</title>
+  <programme start="20261227232306 +0000" stop="20261228002306 +0000" channel="UCvu9pKtF3Y8KaJVD-WMiOrg">
+    <title>Russia COVID Alert LIVE: Schools Close Amid Respiratory Illness Concerns 2026-12-27 23:23</title>
     <desc>Live YouTube stream from NewsX World</desc>
     <category>Live</category>
   </programme>
